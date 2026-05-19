@@ -1,0 +1,59 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "s3-crud-client/1.0.0": {
+        "dependencies": {
+          "AWSSDK.S3": "4.0.23.3"
+        },
+        "runtime": {
+          "s3-crud-client.dll": {}
+        }
+      },
+      "AWSSDK.Core/4.0.7.1": {
+        "runtime": {
+          "lib/net8.0/AWSSDK.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.7.1"
+          }
+        }
+      },
+      "AWSSDK.S3/4.0.23.3": {
+        "dependencies": {
+          "AWSSDK.Core": "4.0.7.1"
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.S3.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.23.3"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "s3-crud-client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AWSSDK.Core/4.0.7.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XA0GHLwEMkoVu3u8neKnLEDD9ViXpn26ie9UhKXZXYRzCRfSFrLWpBOhupWlf+cJEFBYCC5mx2NsN8h59Y+M2Q==",
+      "path": "awssdk.core/4.0.7.1",
+      "hashPath": "awssdk.core.4.0.7.1.nupkg.sha512"
+    },
+    "AWSSDK.S3/4.0.23.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ASgWIoX8j6gG4plWXc22vGx0vVwDuqtjBwl3I2ICa2g6kqneSk47eYlGtRg61M/I8gvvtP8uDpIN73FsmlwqHg==",
+      "path": "awssdk.s3/4.0.23.3",
+      "hashPath": "awssdk.s3.4.0.23.3.nupkg.sha512"
+    }
+  }
+}
